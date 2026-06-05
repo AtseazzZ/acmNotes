@@ -1,3 +1,8 @@
+* 无负权、求一个起点 → Dijkstra
+* 有负权、求一个起点 → Bellman-Ford / SPFA
+* 求任意两点之间最短路 → Floyd
+
+### Dijkstra
 ```
         pq.push({0,1});
 	while(!pq.empty())
